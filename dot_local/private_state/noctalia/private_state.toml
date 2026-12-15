@@ -3,3 +3,4 @@ calendar_credentials_v1 = true
 
 [theme_templates]
 applied_builtin_ids = "alacritty btop ghostty gtk3 gtk4 kcolorscheme niri qt"
+applied_community_ids = "fuzzel neovim opencode spicetify"
